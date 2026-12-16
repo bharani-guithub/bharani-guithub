@@ -1,4 +1,4 @@
-## Hi, I'm Bharani Kumar Velakaturi 👋
+## Hi, I'm Bharani Kumar 👋
 
 **CPA · CFE · Accountant & Auditor at Community CPA & Associates** (Des Moines, Iowa)
 
